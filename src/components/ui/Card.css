@@ -1,0 +1,41 @@
+.rn-card {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background-color: var(--c-white);
+}
+
+/* Variants */
+.rn-card--elevated {
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--c-gray-100);
+}
+
+.rn-card--outline {
+    border: 1px solid var(--c-gray-200);
+    box-shadow: none;
+}
+
+.rn-card--glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Padding */
+.rn-card--p-none {
+    padding: 0;
+}
+
+.rn-card--p-sm {
+    padding: var(--s-3);
+}
+
+.rn-card--p-md {
+    padding: var(--s-4);
+}
+
+.rn-card--p-lg {
+    padding: var(--s-6);
+}

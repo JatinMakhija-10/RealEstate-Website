@@ -1,0 +1,57 @@
+.rn-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-body);
+    font-weight: 500;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+}
+
+/* Sizes */
+.rn-badge--sm {
+    font-size: 0.65rem;
+    padding: 0.125rem 0.375rem;
+    line-height: 1;
+}
+
+.rn-badge--md {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.625rem;
+    line-height: 1.25;
+}
+
+/* Variants */
+.rn-badge--primary {
+    background-color: var(--c-gold);
+    color: var(--c-navy);
+}
+
+.rn-badge--secondary {
+    background-color: var(--c-navy-light);
+    color: var(--c-white);
+}
+
+.rn-badge--success {
+    background-color: #22c55e;
+    /* green-500 */
+    color: white;
+}
+
+.rn-badge--warning {
+    background-color: #f59e0b;
+    /* amber-500 */
+    color: white;
+}
+
+.rn-badge--danger {
+    background-color: #ef4444;
+    /* red-500 */
+    color: white;
+}
+
+.rn-badge--outline {
+    background-color: transparent;
+    color: var(--c-text-primary);
+    border: 1px solid var(--c-gray-300);
+}

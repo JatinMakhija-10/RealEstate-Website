@@ -1,0 +1,122 @@
+.rn-agents-page {
+    background-color: var(--c-gray-50);
+    min-height: 100vh;
+}
+
+.rn-agents-content {
+    padding-top: var(--s-16);
+    padding-bottom: var(--s-24);
+}
+
+.rn-agents-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--s-8);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .rn-agents-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+}
+
+.rn-agent-card {
+    text-align: center;
+}
+
+.rn-agent-card__image-wrap {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-bottom: 4px solid var(--c-gold);
+}
+
+.rn-agent-card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rn-agent-card__content {
+    padding: var(--s-6) var(--s-4);
+}
+
+.rn-agent-card__name {
+    font-size: 1.5rem;
+    color: var(--c-navy);
+    margin-bottom: var(--s-1);
+}
+
+.rn-agent-card__role {
+    color: var(--c-text-muted);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--s-6);
+}
+
+.rn-agent-card__stats {
+    display: flex;
+    justify-content: center;
+    gap: var(--s-6);
+    margin-bottom: var(--s-6);
+    padding: var(--s-4) 0;
+    border-top: 1px solid var(--c-gray-100);
+    border-bottom: 1px solid var(--c-gray-100);
+}
+
+.rn-agent-card__stats div {
+    display: flex;
+    flex-direction: column;
+}
+
+.rn-agent-card__stats strong {
+    font-size: 1.25rem;
+    color: var(--c-navy);
+    font-family: var(--font-heading);
+}
+
+.rn-agent-card__stats span {
+    font-size: 0.75rem;
+    color: var(--c-text-muted);
+}
+
+.rn-agent-card__actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--s-2);
+}
+
+.rn-agent-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: var(--radius-md);
+    background-color: var(--c-gray-100);
+    color: var(--c-text-secondary);
+    transition: all 0.2s;
+}
+
+.rn-agent-btn:hover {
+    background-color: var(--c-gray-200);
+    color: var(--c-navy);
+}
+
+.rn-agent-btn--primary {
+    flex: 1;
+    background-color: var(--c-navy);
+    color: var(--c-white);
+    gap: var(--s-2);
+    padding: 0 var(--s-4);
+    width: auto;
+    font-weight: 500;
+}
+
+.rn-agent-btn--primary:hover {
+    background-color: var(--c-gold);
+    color: var(--c-navy);
+}
